@@ -3,7 +3,7 @@
 This file describes how the thesis code was reorganized into one pipeline (December 2026). The main changes were in order to make the 
 remove hard coded paths, make the code into once final pipeline, and remove or divert exploratory testing and plots. Most of the original 
 comments and code is left as is to preserve some of the thinking behind the process since the thesis results have been superseded by 
-and academic paper.
+an academic paper.
 
 Testing: all scripts and notebooks parse in R. `run_pipeline.R` ran steps 1–5 from start to finish
 on small made-up data (12 counties, random rasters). Step 0 and the optional Chen comparison need the
