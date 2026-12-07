@@ -1,13 +1,16 @@
 # Changelog
 
-This file describes how the thesis code was reorganised into one pipeline (December 2026). The original
-scripts are kept in `_archive/original_scripts/` for reference.
+This file describes how the thesis code was reorganized into one pipeline (December 2026). The main changes were in order to make the 
+remove hard coded paths, make the code into once final pipeline, and remove or divert exploratory testing and plots. Most of the original 
+comments and code is left as is to preserve some of the thinking behind the process since the thesis results have been superseded by 
+and academic paper.
 
 Testing: all scripts and notebooks parse in R. `run_pipeline.R` ran steps 1–5 from start to finish
 on small made-up data (12 counties, random rasters). Step 0 and the optional Chen comparison need the
-real input files and were not run in this layout.
+real input files and were not run in this layout. I will make a full run soon, and update the testing 
+in the README once complete.
 
-The reorganisation and documentation were done with help from an AI assistant (Claude).
+The reorganization and documentation were done with help from an AI assistant (Claude).
 
 ---
 
