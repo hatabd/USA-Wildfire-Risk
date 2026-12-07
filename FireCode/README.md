@@ -82,8 +82,6 @@ FireCode/
 │   ├── raw/                         # inputs (not in git, see Data sources)
 │   └── intermediate/                # files one step writes for the next (not in git)
 ├── outputs/                         # final layers, figures/, tables/ (not in git)
-├── docs/How_to_run_FireCode.docx    # my original run notes
-├── _archive/original_scripts/       # the thesis scripts, unchanged
 ├── CHANGELOG.md                     # how the code was reorganised
 ├── LICENSE                          # MIT
 └── .gitignore
